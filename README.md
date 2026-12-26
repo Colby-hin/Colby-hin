@@ -38,6 +38,11 @@ Throughout my career so far I’ve been intrigued by the concept of understandin
 - [STIG Scan on Windows VM](https://medium.com/@colbyhinchy/using-a-stig-scan-template-74755165e23b)
 - [Azure VM Scan with Tenable](https://medium.com/@colbyhinchy/azure-vm-scanning-with-tenable-non-credentialed-vs-credentialed-f973819e63c8)
 
+</div>
+
+## Systems Administration and Troubleshooting
+
+
 
 </div>
 
