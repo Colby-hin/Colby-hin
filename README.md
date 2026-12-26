@@ -42,23 +42,27 @@ Throughout my career so far I’ve been intrigued by the concept of understandin
 
 ## Systems Administration and Troubleshooting
 
+- [PostgreSQL Connection Troubleshooting](https://github.com/Colby-hin/PostgreSQL-Connection-Troubleshooting)
 
 
 </div>
 
 ## GRC Engineering
+
 - [Governed Patient Intake Pipeline](https://github.com/Colby-hin/cgep-capstone)
 
 
 </div>
 
 ## Python & Security Automation
+
 - [Password Strength Evaluator](https://github.com/Colby-hin/password-evaluator)
 
 
 </div>
 
 ## IAM Projects
+
 - [Okta and Active Directory Integration](https://medium.com/@colbyhinchy/active-directory-and-okta-integration-7e0b20dc3c82)
 
 
